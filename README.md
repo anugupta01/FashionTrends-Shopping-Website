@@ -1,6 +1,6 @@
 # Fashion-Trends-EcomerceShoppingWebsite
 
-This project was generated with Next.js version 16.2.12
+This project was generated with Next.js version 16.5.0
 
 ## Development server
 
